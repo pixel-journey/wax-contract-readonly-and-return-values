@@ -1,0 +1,13 @@
+{
+  "name": "wax-contract-readonly-and-return-values",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Educational WAX/Antelope C++ read-only actions and action return values",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
