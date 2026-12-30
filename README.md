@@ -21,6 +21,8 @@ With `rate_bps = 250` (2.50%):
 - Calling read-only `quote(10000000000)` returns `{ gross_amount: 10000000000, fee_amount: 250000000, net_amount: 9750000000, rate_bps: 250 }` with zero transaction fees and no wallet popup.
 - Calling `credit("alice.wax", 500)` mutates `ledger` and returns `{ owner: "alice.wax", added: 500, new_balance: 500 }` directly in the transaction trace.
 
+`5000` bps of gross `3` is a fee of `1` and a net of `2`. At 250 bps, gross `39` pays `0` and gross `40` pays `1`. [HALF-IS-NOT-EVEN.md](HALF-IS-NOT-EVEN.md).
+
 ## Running Tests & Compilation
 
 ```bash
